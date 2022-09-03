@@ -1,0 +1,11 @@
+Rest api tutorials
+
+| Route       | Method      | Type        | Full route  | Description |
+| ----------- | ----------- | ----------- | ----------- | ----------- | 
+| /employee   | GET         | JSON | https://dummy.restapiexample.com/api/v1/employees | Get all employee data  |
+| /employee/{id} | GET | JSON | https://dummy.restapiexample.com/api/v1/employee/1 | Get a single employee data |
+|/create | POST | JSON | https://dummy.restapiexample.com/api/v1/create | Create new record in database         |
+|/update/{id} | PUT | JSON | https://dummy.restapiexample.com/api/v1/update/21 | Update an employee record      |
+|/delete/{id} | DELETE | JSON | https://dummy.restapiexample.com/api/v1/delete/2 | Delete an employee record    |
+
+
